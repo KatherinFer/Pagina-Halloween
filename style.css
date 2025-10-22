@@ -1,0 +1,37 @@
+body{
+    background-color: #1b1b1b;
+    color: #f8f8f8;
+    font-family: 'Segoe UI', sans-serif;
+}
+.sidebar{
+    min-height: 100hv;
+    background-color: #222;
+    padding: 20px;
+}
+.sidebar a {
+    color: #f8f8f8;
+    text-decoration: none;
+    display: block;
+    padding: 10px;
+    border-radius: 8px;
+}
+.sidebar a:hover {
+    background-color: #ff7518;
+    color: white;
+}
+.main-content {
+    padding: 30px;
+}
+.img-thumbnail {
+    height: 100px;
+    display: flex;
+    align-items: center;
+}
+footer {
+    background-color: #111;
+    color: #bbb;
+    text-align: center;
+    padding: 15px;
+    margin-top: 40px;
+    border-top: 1px solid #333;
+}
