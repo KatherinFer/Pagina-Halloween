@@ -1,0 +1,37 @@
+body{
+    background-color: #1b1b1b;
+    color: #f8f8f8;
+    font-family: 'Segoe UI', sans-serif;
+    margin: 0;
+    padding: 0;
+}
+/* Menu lateral */
+.sidebar{
+    min-height: 100vh;
+    background-color: #1f1f1f;
+    padding: 20px;
+}
+.img-thumbnail {
+    height: 170px;
+}
+.sidebar h3 {
+    color: #ff7518;
+    text-align: center;
+    margin-bottom: 30px;
+}
+.sidebar a {
+    color: #f8f8f8;
+    text-decoration: none;
+    display: block;
+    padding: 10px;
+    border-radius: 10px;
+    margin-bottom: 5px;
+}
+.sidebar a:hover {
+    background-color: #ff7518;
+    color: #fff;
+}
+/* Contenido principal - Formulario */
+.main-content{
+    padding: 40px;
+}
